@@ -252,17 +252,17 @@ img{display:block;max-width:100%}
 .cjump:hover{background:#4E86EC;color:#fff;transform:translateY(2px);border-color:#4E86EC}
 
 /* ================= FULL-BLEED PROJECT SHOWS ================= */
-.show{position:relative;height:100svh;min-height:480px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#0F1220}
+.proj{position:relative;height:100svh;min-height:480px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#0F1220}
 .frame{position:relative;flex:none;width:max(100vw,calc(100svh * 16 / 9));aspect-ratio:16/9;container-type:size}
 .art{position:absolute;inset:0;overflow:hidden}
 .plate{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
-.show.in .plate{animation:plateDrift 16s ease-in-out infinite alternate}
+.proj.in .plate{animation:plateDrift 16s ease-in-out infinite alternate}
 @keyframes plateDrift{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.07) translate3d(-.6%,-.8%,0)}}
 .scrim{position:absolute;inset:0;pointer-events:none}
 .lay{position:absolute;opacity:0;pointer-events:none;will-change:transform,opacity}
 .lay>i{display:block;width:100%;height:100%;background-repeat:no-repeat;animation:layFloat var(--fdur,7s) ease-in-out var(--fdel,0s) infinite alternate}
 .lay img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
-.show.in .lay{animation:layIn var(--idur,.95s) var(--ease-spring) var(--ld,0s) both}
+.proj.in .lay{animation:layIn var(--idur,.95s) var(--ease-spring) var(--ld,0s) both}
 @keyframes layIn{0%{opacity:0;transform:translate3d(0,var(--ty,3.4cqw),0) scale(var(--sc,.86)) rotate(var(--rot,0deg))}62%{opacity:1}100%{opacity:1;transform:none}}
 @keyframes layFloat{from{transform:translate3d(0,0,0) rotate(0deg)}to{transform:translate3d(var(--fx,0cqw),var(--fy,-.8cqw),0) rotate(var(--frot,.6deg))}}
 
@@ -270,7 +270,7 @@ img{display:block;max-width:100%}
 .txt{position:absolute;inset:0;pointer-events:none;z-index:6}
 .txt>*{pointer-events:auto}
 .tx{position:absolute;margin:0;opacity:0;transform:translateY(1.5cqw);transition:opacity .9s var(--ease-out),transform 1.05s var(--ease-out);transition-delay:calc(var(--d,0) * .085s + .12s)}
-.show.in .tx{opacity:1;transform:none}
+.proj.in .tx{opacity:1;transform:none}
 .t-proj{top:6.6%;right:3.6%;font-size:.84cqw;font-weight:700;letter-spacing:.14em;color:#fff;opacity:.95}
 .t-eyebrow{font-weight:800;letter-spacing:.03em}
 .t-title{margin:0;font-weight:900;word-break:keep-all}
@@ -281,7 +281,7 @@ img{display:block;max-width:100%}
 .tmeta dd{margin:0;display:flex;align-items:center;gap:.55cqw;font-weight:500;white-space:nowrap}
 .tmeta .tool{width:1.88cqw;height:1.88cqw}
 .cta{position:absolute;display:inline-flex;align-items:center;gap:.7cqw;padding:1.05cqw 1.9cqw;border-radius:999px;font-size:1.02cqw;font-weight:700;letter-spacing:-.01em;box-shadow:0 1.4cqw 2.6cqw -1.2cqw rgba(20,40,110,.5);transition:opacity .9s var(--ease-out),transform .3s var(--ease-out),box-shadow .3s,background .2s;opacity:0;transform:translateY(1.5cqw)}
-.show.in .cta{opacity:1;transform:none;transition-delay:calc(var(--d,0) * .085s + .12s)}
+.proj.in .cta{opacity:1;transform:none;transition-delay:calc(var(--d,0) * .085s + .12s)}
 .cta svg{width:1.3cqw;height:1.3cqw;transition:transform .25s var(--ease-out)}
 .cta:hover svg{transform:translateX(.3cqw)}
 .cta:hover{box-shadow:0 1.8cqw 3.4cqw -1.2cqw rgba(20,40,110,.55)}
@@ -561,12 +561,12 @@ img{display:block;max-width:100%}
   .cjump{opacity:1;top:-4px;width:22px;height:22px;font-size:11px;right:4px}
 
   /* shows: art on top (16:9), text below in flow */
-  .show{height:auto;min-height:0;display:block;overflow:visible;padding-bottom:4px}
+  .proj{height:auto;min-height:0;display:block;overflow:visible;padding-bottom:4px}
   .frame{width:100%;aspect-ratio:auto;container-type:normal;display:flex;flex-direction:column}
   .art{position:relative;inset:auto;width:100%;aspect-ratio:16/9;container-type:size;overflow:hidden}
   .txt{position:relative;inset:auto;padding:22px 18px 30px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:auto}
   .tx{position:relative;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;transform:translateY(14px)!important;font-size:inherit}
-  .show.in .tx{transform:none!important}
+  .proj.in .tx{transform:none!important}
   .t-proj{position:absolute!important;left:auto!important;right:12px!important;top:12px!important;font-size:10px}
   .t-eyebrow{font-size:11px;letter-spacing:.16em}
   .t-title,.ow-logo{font-size:27px!important;line-height:1.18}
@@ -577,7 +577,7 @@ img{display:block;max-width:100%}
   .tmeta dd{font-size:12.5px!important;gap:5px}
   .tmeta .tool{width:20px!important;height:20px!important}
   .cta{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:translateY(14px)!important;margin-top:6px;padding:10px 18px;font-size:12.5px;gap:6px}
-  .show.in .cta{transform:none!important}
+  .proj.in .cta{transform:none!important}
   .cta svg{width:15px;height:15px}
   .t-cat{display:none}
   .t-en{font-size:16px!important;left:auto!important;top:auto!important}
@@ -914,7 +914,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 01 atomate ============ -->
-  <section class="show proj snap" id="atomate" data-dark="0" aria-label="01 atomate">
+  <section class="proj snap" id="atomate" data-dark="0" aria-label="01 atomate">
     <div class="frame">
       <div class="art">
         <div class="lay" role="img" aria-label="" style="left:0.000%;top:43.611%;width:100.000%;height:56.389%;--ld:0.05s;--ty:0cqw;--sc:1;--rot:0deg;--idur:1.3s;--fdel:0s;--fdur:9.5s;--fx:.55cqw;--fy:-.35cqw;--frot:.25deg;z-index:1"><i style="background-image:url(assets/layers/atomate-sprite.webp);background-size:100.0000% 297.7011%;background-position:0.0000% 72.4252%"></i></div>
@@ -938,7 +938,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 02 corsair ============ -->
-  <section class="show proj snap" id="corsair" data-dark="1" aria-label="02 corsair">
+  <section class="proj snap" id="corsair" data-dark="1" aria-label="02 corsair">
     <div class="frame">
       <div class="art">
         <img class="plate" src="assets/slides/responsive-01.webp" alt="커세어 × 폴아웃 표지" draggable="false">
@@ -959,7 +959,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 03 overwatch ============ -->
-  <section class="show proj snap" id="overwatch" data-dark="1" aria-label="03 overwatch">
+  <section class="proj snap" id="overwatch" data-dark="1" aria-label="03 overwatch">
     <div class="frame">
       <div class="art">
         <img class="plate" src="assets/slides/promo-01.webp" alt="오버워치 × 르세라핌 표지" draggable="false">
@@ -984,7 +984,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 04 after-the-rain ============ -->
-  <section class="show proj snap" id="after-the-rain" data-dark="1" aria-label="04 after-the-rain">
+  <section class="proj snap" id="after-the-rain" data-dark="1" aria-label="04 after-the-rain">
     <div class="frame">
       <div class="art">
         <img class="plate" src="assets/slides/homescreen-01.webp" alt="비가 갠 뒤 표지" draggable="false">
@@ -1006,7 +1006,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 05 boseup ============ -->
-  <section class="show proj snap" id="boseup" data-dark="1" aria-label="05 boseup">
+  <section class="proj snap" id="boseup" data-dark="1" aria-label="05 boseup">
     <div class="frame">
       <div class="art">
         <img class="plate" src="assets/slides/brand-01.webp" alt="#보습공간 표지" draggable="false">
@@ -1025,7 +1025,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 06 atofriends ============ -->
-  <section class="show proj snap" id="atofriends" data-dark="1" aria-label="06 atofriends">
+  <section class="proj snap" id="atofriends" data-dark="1" aria-label="06 atofriends">
     <div class="frame">
       <div class="art">
         <div class="rays" aria-hidden="true"></div>
@@ -1048,7 +1048,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 07 atomate-uxui ============ -->
-  <section class="show proj snap" id="atomate-uxui" data-dark="0" aria-label="07 atomate-uxui">
+  <section class="proj snap" id="atomate-uxui" data-dark="0" aria-label="07 atomate-uxui">
     <div class="frame">
       <div class="art">
         <div class="barframe" aria-hidden="true"></div>
@@ -1071,7 +1071,7 @@ img{display:block;max-width:100%}
   </section>
 
   <!-- ============ 08 motion ============ -->
-  <section class="show proj snap" id="motion" data-dark="1" aria-label="08 motion">
+  <section class="proj snap" id="motion" data-dark="1" aria-label="08 motion">
     <div class="frame">
       <div class="art">
         <div class="krows" aria-hidden="true">
