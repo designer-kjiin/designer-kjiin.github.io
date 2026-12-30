@@ -551,20 +551,24 @@ img{display:block;max-width:100%}
   .crow{padding-top:26px;margin-top:22px}
   .crow+.crow{margin-top:22px}
   .crow .cline{display:none}
-  .cnode{top:0}
-  .cnode i{width:12px;height:12px;box-shadow:0 0 0 3px #fff,0 0 0 5px #8FAEF2}
-  .cnode::before{width:26px;height:26px}
-  .cnode::after{width:44px;height:44px}
-  .clabel{font-size:8.5px;margin-bottom:8px;letter-spacing:.03em;white-space:normal}
+  .cnode{display:none}
+  .clabel{font-size:8.5px;margin-bottom:8px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
   .cthumb{border-radius:7px}
   .ctitle{font-size:12px;line-height:1.3;margin-top:8px}
-  .cjump{opacity:1;top:-4px;width:22px;height:22px;font-size:11px;right:4px}
+  .cjump{opacity:1;top:14px;width:22px;height:22px;font-size:11px;right:2px}
 
   /* shows: art on top (16:9), text below in flow */
   .proj{height:auto;min-height:0;display:block;overflow:visible;padding-bottom:4px}
   .frame{width:100%;aspect-ratio:auto;container-type:normal;display:flex;flex-direction:column}
   .art{position:relative;inset:auto;width:100%;aspect-ratio:16/9;container-type:size;overflow:hidden}
-  .txt{position:relative;inset:auto;padding:22px 18px 30px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:auto}
+  .txt{position:relative;inset:auto;padding:22px 18px 30px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:auto;background:#F4F8FE}
+  #corsair .txt{background:#131318}
+  #overwatch .txt{background:#0E0B1A}
+  #after-the-rain .txt{background:#4F7C9E}
+  #boseup .txt{background:#1C1510}
+  #atofriends .txt{background:#3646E8}
+  #motion .txt{background:#2A0D5C}
+  #atomate .t-proj,#atomate-uxui .t-proj{color:#3D7AEF}
   .tx{position:relative;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;transform:translateY(14px)!important;font-size:inherit}
   .proj.in .tx{transform:none!important}
   .t-proj{position:absolute!important;left:auto!important;right:12px!important;top:12px!important;font-size:10px}
@@ -606,7 +610,7 @@ img{display:block;max-width:100%}
 
   /* contact */
   .contact{padding:70px 0 26px;align-items:flex-start;--u:1px}
-  .cstage{width:100%;aspect-ratio:auto;border-radius:0;display:flex;flex-direction:column;align-items:center;padding:58px 18px 34px;box-shadow:none}
+  .cstage{width:100%;aspect-ratio:auto;border-radius:0;display:flex;flex-direction:column;align-items:center;padding:58px 18px 34px;box-shadow:none;container-type:normal;overflow:visible}
   .csheet{position:relative;inset:auto;width:100%;border-radius:20px;border:1.5px solid rgba(255,255,255,.85);padding:44px 14px 30px;display:flex;flex-direction:column;align-items:center}
   .csheet-space{display:none}
   .ctxt{position:relative;inset:auto;padding:0;z-index:5}
