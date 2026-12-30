@@ -589,6 +589,31 @@
     previews.forEach(p => p.classList.add('in'));
   }
 
+  /* ---------- 5) gentle scroll settle: each full-screen section lightly locks in ---------- */
+  const secs = [...document.querySelectorAll('.hero, .preview')];
+  let settleTimer = 0, snapAnimating = false;
+  function snapToNearest(){
+    if (reduced) return;
+    const y = window.scrollY;
+    let best = 0, bd = Infinity;
+    for (const s of secs){
+      const t = s.offsetTop;
+      const d = Math.abs(t - y);
+      if (d < bd){ bd = d; best = t; }
+    }
+    if (bd > 2){
+      snapAnimating = true;
+      window.scrollTo({top: best, behavior: 'smooth'});
+      clearTimeout(snapToNearest._t);
+      snapToNearest._t = setTimeout(() => { snapAnimating = false; }, 700);
+    }
+  }
+  window.addEventListener('scroll', () => {
+    if (reduced || snapAnimating) return;
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(snapToNearest, 150);
+  }, {passive: true});
+
   /* resize: keep parallax unit fresh (unit() is computed each frame) */
 })();
 </script>
