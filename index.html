@@ -352,9 +352,9 @@
   .scene .el{
     position:absolute;display:block;pointer-events:none;
     opacity:0;transform:translate3d(0,3.6cqw,0) scale(.9);will-change:transform,opacity;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%),linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%);
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fx,4%),#000 calc(100% - var(--fx,4%)),transparent 100%),linear-gradient(180deg,transparent 0,#000 var(--fy,4%),#000 calc(100% - var(--fy,4%)),transparent 100%);
     -webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%),linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,#000 var(--fx,4%),#000 calc(100% - var(--fx,4%)),transparent 100%),linear-gradient(180deg,transparent 0,#000 var(--fy,4%),#000 calc(100% - var(--fy,4%)),transparent 100%);
     mask-composite:intersect;
   }
   .proj.in .scene .el{animation:elIn .95s var(--ease-spring) var(--delay) both}
@@ -641,7 +641,7 @@
           <li><span class="d">2022.07</span><span>미래엔 초등교과서 표지디자인 부문 입선</span></li>
           <li><span class="d">2022.07</span><span>커뮤니케이션디자인 자유 부문 입선</span></li>
           <li><span class="d">2021.07</span><span>커뮤니케이션디자인 자유 부문 입선</span></li>
-          <li><span class="d">2019.12</span><span>홍보영상시회 금상</span></li>
+          <li><span class="d">2019.12</span><span>홍보경시대회 금상</span></li>
           <li><span class="d">2020.06</span><span>사운드 수퍼바이저 공모전 금상</span></li>
           <li><span class="d">2019.02</span><span>자격증 취득 우수상 동상</span></li>
             </ul>
@@ -790,12 +790,12 @@
       </div>
       <div class="proj-visual st" style="--d:2">
         <div class="scene scene--atomate" data-scene>
-        <span class="el" style="left:67.708%;top:6.667%;width:10.417%;height:17.593%;--delay:0.3s;--dur:6.0s;--fd:5.1s;--rot:1.0deg"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:960.00%;left:-650.00%;top:-37.89%"></span></span>
-        <span class="el" style="left:47.135%;top:11.852%;width:25.365%;height:83.519%;--delay:0.46s;--dur:7.0s;--fd:5.6s;--rot:0.55deg"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:394.25%;left:-185.83%;top:-14.19%"></span></span>
-        <span class="el" style="left:29.792%;top:57.037%;width:6.354%;height:10.185%;--delay:0.66s;--dur:5.4s;--fd:3.4s;--rot:1.3deg"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:1573.77%;left:-468.85%;top:-560.00%"></span></span>
-        <span class="el" style="left:31.250%;top:60.370%;width:19.375%;height:30.926%;--delay:0.56s;--dur:6.6s;--fd:4.9s;--rot:-0.55deg"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:516.13%;left:-161.29%;top:-195.21%"></span></span>
-        <span class="el" style="left:85.208%;top:72.407%;width:13.333%;height:24.815%;--delay:0.8s;--dur:5.8s;--fd:3.3s;--rot:1.1deg"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:750.00%;left:-639.06%;top:-291.79%"></span></span>
-        <span class="el" style="left:72.083%;top:11.852%;width:24.583%;height:83.889%;--delay:0.7s;--dur:7.4s;--fd:5.2s;--rot:-0.5deg"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:406.78%;left:-293.22%;top:-14.13%"></span></span>
+        <span class="el" style="left:67.708%;top:6.667%;width:10.417%;height:17.593%;--delay:0.3s;--dur:6.0s;--fd:5.1s;--rot:1.0deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:960.00%;left:-650.00%;top:-37.89%"></span></span>
+        <span class="el" style="left:47.135%;top:11.852%;width:25.365%;height:83.519%;--delay:0.46s;--dur:7.0s;--fd:5.6s;--rot:0.55deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:394.25%;left:-185.83%;top:-14.19%"></span></span>
+        <span class="el" style="left:29.792%;top:57.037%;width:6.354%;height:10.185%;--delay:0.66s;--dur:5.4s;--fd:3.4s;--rot:1.3deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:1573.77%;left:-468.85%;top:-560.00%"></span></span>
+        <span class="el" style="left:31.250%;top:60.370%;width:19.375%;height:30.926%;--delay:0.56s;--dur:6.6s;--fd:4.9s;--rot:-0.55deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:516.13%;left:-161.29%;top:-195.21%"></span></span>
+        <span class="el" style="left:85.208%;top:72.407%;width:13.333%;height:24.815%;--delay:0.8s;--dur:5.8s;--fd:3.3s;--rot:1.1deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:750.00%;left:-639.06%;top:-291.79%"></span></span>
+        <span class="el" style="left:72.083%;top:11.852%;width:24.583%;height:83.889%;--delay:0.7s;--dur:7.4s;--fd:5.2s;--rot:-0.5deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/app-01.webp" alt="" style="width:406.78%;left:-293.22%;top:-14.13%"></span></span>
       </div>
       </div>
     </div>
@@ -868,7 +868,7 @@
         </div>
       </div>
       <div class="proj-visual st" style="--d:2">
-        <div class="mock" style="aspect-ratio:1300/1080"><img src="assets/slides/homescreen-01.webp" alt="" style="width:147.69%;left:-47.69%;top:0.00%"></div>
+        <div class="mock" style="aspect-ratio:1215/1080"><img src="assets/slides/homescreen-01.webp" alt="" style="width:158.02%;left:-58.02%;top:0.00%"></div>
       </div>
     </div>
   </section>
@@ -892,7 +892,7 @@
         </div>
       </div>
       <div class="proj-visual st" style="--d:2">
-        <div class="mock" style="aspect-ratio:1300/1080"><img src="assets/slides/brand-01.webp" alt="" style="width:147.69%;left:-47.69%;top:0.00%"></div>
+        <div class="mock" style="aspect-ratio:1010/840"><img src="assets/slides/brand-01.webp" alt="" style="width:190.10%;left:-90.10%;top:-28.57%"></div>
       </div>
     </div>
   </section>
@@ -917,11 +917,11 @@
       </div>
       <div class="proj-visual st" style="--d:2">
         <div class="scene scene--friends" data-scene>
-        <span class="el" style="left:53.750%;top:11.852%;width:29.479%;height:35.185%;--delay:0.25s;--dur:6.4s;--fd:5.6s;--rot:0.8deg"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:339.22%;left:-182.33%;top:-33.68%"></span></span>
-        <span class="el" style="left:40.208%;top:49.815%;width:13.958%;height:35.556%;--delay:0.48s;--dur:5.4s;--fd:3.9s;--rot:2.2deg"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:716.42%;left:-288.06%;top:-140.10%"></span></span>
-        <span class="el" style="left:53.542%;top:50.185%;width:13.438%;height:34.444%;--delay:0.58s;--dur:5.8s;--fd:4.0s;--rot:-2.0deg"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:744.19%;left:-398.45%;top:-145.70%"></span></span>
-        <span class="el" style="left:66.771%;top:48.889%;width:13.333%;height:35.926%;--delay:0.68s;--dur:5.2s;--fd:3.1s;--rot:2.0deg"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:750.00%;left:-500.78%;top:-136.08%"></span></span>
-        <span class="el" style="left:79.062%;top:49.259%;width:16.979%;height:35.185%;--delay:0.78s;--dur:5.6s;--fd:3.2s;--rot:-2.2deg"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:588.96%;left:-465.64%;top:-140.00%"></span></span>
+        <span class="el" style="left:52.604%;top:9.815%;width:31.771%;height:39.259%;--delay:0.25s;--dur:6.4s;--fd:5.6s;--rot:0.8deg;--fx:3.6%;--fy:5.2%"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:314.75%;left:-165.57%;top:-25.00%"></span></span>
+        <span class="el" style="left:39.375%;top:48.333%;width:15.625%;height:38.519%;--delay:0.48s;--dur:5.4s;--fd:3.9s;--rot:2.2deg;--fx:5.3%;--fy:3.8%"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:640.00%;left:-252.00%;top:-125.48%"></span></span>
+        <span class="el" style="left:52.812%;top:48.889%;width:14.896%;height:37.037%;--delay:0.58s;--dur:5.8s;--fd:4.0s;--rot:-2.0deg;--fx:4.9%;--fy:3.5%"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:671.33%;left:-354.55%;top:-132.00%"></span></span>
+        <span class="el" style="left:66.042%;top:47.593%;width:14.792%;height:37.037%;--delay:0.68s;--dur:5.2s;--fd:3.1s;--rot:2.0deg;--fx:4.9%;--fy:3.5%"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:676.06%;left:-446.48%;top:-128.50%"></span></span>
+        <span class="el" style="left:78.333%;top:47.963%;width:18.438%;height:37.407%;--delay:0.78s;--dur:5.6s;--fd:3.2s;--rot:-2.2deg;--fx:4.0%;--fy:3.5%"><span class="el-i"><img src="assets/slides/character-01.webp" alt="" style="width:542.37%;left:-424.86%;top:-128.22%"></span></span>
       </div>
       </div>
     </div>
@@ -947,13 +947,13 @@
       </div>
       <div class="proj-visual st" style="--d:2">
         <div class="scene scene--uxui" data-scene>
-        <span class="el" style="left:46.979%;top:11.296%;width:8.958%;height:19.074%;--delay:0.3s;--dur:6.0s;--fd:5.1s;--rot:1.0deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:1116.28%;left:-524.42%;top:-59.22%"></span></span>
-        <span class="el" style="left:70.938%;top:12.778%;width:4.896%;height:9.259%;--delay:0.62s;--dur:5.4s;--fd:3.5s;--rot:1.3deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:2042.55%;left:-1448.94%;top:-138.00%"></span></span>
-        <span class="el" style="left:49.896%;top:52.963%;width:4.896%;height:7.778%;--delay:0.7s;--dur:5.0s;--fd:2.8s;--rot:-1.2deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:2042.55%;left:-1019.15%;top:-680.95%"></span></span>
-        <span class="el" style="left:35.833%;top:56.111%;width:19.688%;height:31.481%;--delay:0.54s;--dur:6.7s;--fd:5.0s;--rot:-0.55deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:507.94%;left:-182.01%;top:-178.24%"></span></span>
-        <span class="el" style="left:56.146%;top:22.407%;width:18.438%;height:67.222%;--delay:0.44s;--dur:7.0s;--fd:5.6s;--rot:0.55deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:542.37%;left:-304.52%;top:-33.33%"></span></span>
-        <span class="el" style="left:84.479%;top:73.704%;width:13.750%;height:22.778%;--delay:0.8s;--dur:5.7s;--fd:3.2s;--rot:1.1deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:727.27%;left:-614.39%;top:-323.58%"></span></span>
-        <span class="el" style="left:73.854%;top:11.852%;width:21.667%;height:67.593%;--delay:0.68s;--dur:7.4s;--fd:5.3s;--rot:-0.5deg"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:461.54%;left:-340.87%;top:-17.53%"></span></span>
+        <span class="el" style="left:46.979%;top:11.296%;width:8.958%;height:19.074%;--delay:0.3s;--dur:6.0s;--fd:5.1s;--rot:1.0deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:1116.28%;left:-524.42%;top:-59.22%"></span></span>
+        <span class="el" style="left:70.938%;top:12.778%;width:4.896%;height:9.259%;--delay:0.62s;--dur:5.4s;--fd:3.5s;--rot:1.3deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:2042.55%;left:-1448.94%;top:-138.00%"></span></span>
+        <span class="el" style="left:49.896%;top:52.963%;width:4.896%;height:7.778%;--delay:0.7s;--dur:5.0s;--fd:2.8s;--rot:-1.2deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:2042.55%;left:-1019.15%;top:-680.95%"></span></span>
+        <span class="el" style="left:35.833%;top:56.111%;width:19.688%;height:31.481%;--delay:0.54s;--dur:6.7s;--fd:5.0s;--rot:-0.55deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:507.94%;left:-182.01%;top:-178.24%"></span></span>
+        <span class="el" style="left:56.146%;top:22.407%;width:18.438%;height:67.222%;--delay:0.44s;--dur:7.0s;--fd:5.6s;--rot:0.55deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:542.37%;left:-304.52%;top:-33.33%"></span></span>
+        <span class="el" style="left:84.479%;top:73.704%;width:13.750%;height:22.778%;--delay:0.8s;--dur:5.7s;--fd:3.2s;--rot:1.1deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:727.27%;left:-614.39%;top:-323.58%"></span></span>
+        <span class="el" style="left:73.854%;top:11.852%;width:21.667%;height:67.593%;--delay:0.68s;--dur:7.4s;--fd:5.3s;--rot:-0.5deg;--fx:4.0%;--fy:4.0%"><span class="el-i"><img src="assets/slides/uxui-01.webp" alt="" style="width:461.54%;left:-340.87%;top:-17.53%"></span></span>
       </div>
       </div>
     </div>
