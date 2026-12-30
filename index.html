@@ -277,7 +277,7 @@
   .chead .tip{font-size:12px;color:#7D8EB0;font-weight:600;letter-spacing:-.01em;text-align:right;line-height:1.5}
   .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.15vh,14px) clamp(12px,1.5vw,22px)}
   .ccard{
-    position:relative;border-radius:18px;background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.9);
+    position:relative;min-width:0;border-radius:18px;background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.9);
     box-shadow:0 20px 44px -32px rgba(70,100,180,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
     opacity:0;transform:translateY(22px);
     transition:opacity .7s var(--ease-out),transform .7s var(--ease-out),box-shadow .25s,border-color .25s;
@@ -285,7 +285,7 @@
   .contents.in .ccard{opacity:1;transform:none;transition-delay:calc(var(--d) * .07s)}
   .ccard:hover{box-shadow:0 26px 54px -28px rgba(60,100,200,.55);border-color:#fff;transform:translateY(-3px)}
   .contents.in .ccard:hover{transition-delay:0s}
-  .ccard-main{display:flex;align-items:center;gap:clamp(10px,1vw,16px);padding:9px 14px 9px 9px}
+  .ccard-main{display:flex;align-items:center;gap:clamp(10px,1vw,16px);padding:9px 14px 9px 9px;min-width:0}
   .ccard-thumb{flex:0 0 clamp(92px,9vw,148px);aspect-ratio:16/9;border-radius:11px;overflow:hidden;box-shadow:0 8px 18px -10px rgba(40,70,150,.5)}
   .ccard-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease-out)}
   .ccard:hover .ccard-thumb img{transform:scale(1.07)}
@@ -423,7 +423,7 @@
   /* ================= MOBILE ================= */
   @media (max-width:900px){
     html{scroll-snap-type:none}
-    .snap{min-height:auto;height:auto!important;scroll-snap-align:none}
+    .snap:not(.hero){min-height:auto;height:auto!important;scroll-snap-align:none}
     .hero{height:100svh;min-height:520px}
     .proj-wrap{grid-template-columns:1fr;gap:22px}
     .proj-visual{order:-1}
